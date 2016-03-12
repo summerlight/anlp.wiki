@@ -6,7 +6,8 @@
 
 * [Wikipedia page for NLP categories](https://en.wikipedia.org/wiki/Template:Natural_Language_Processing)
 
-* [Stanford's Deep Learning for Natural Language Processing course](http://cs224d.stanford.edu/). Applying deep learning to NLP becomes a quite hot trend recently, though someone need to be familiar with machine learning techniques
+* [Stanford's Deep Learning for Natural Language Processing course](http://cs224d.stanford.edu/).
+  * Applying deep learning to NLP becomes a quite hot trend recently, though someone need to be familiar with machine learning techniques.
 
 * [Narrative generation](http://xenia.media.mit.edu/~mueller/storyund/storyres.html)
 

@@ -2,6 +2,18 @@
 
 * lyric translation from english to other language with meaningful sentences
 
+* Automatic synthesizing of a constructed language
+
 * [Wikipedia page for NLP categories](https://en.wikipedia.org/wiki/Template:Natural_Language_Processing)
 
-* [Stanford's Deep Learning for Natural Language Processing course](http://cs224d.stanford.edu/)
+* [Stanford's Deep Learning for Natural Language Processing course](http://cs224d.stanford.edu/). Applying deep learning to NLP becomes a quite hot trend recently, though someone need to be familiar with machine learning techniques
+
+* [Narrative generation](http://xenia.media.mit.edu/~mueller/storyund/storyres.html)
+
+* Augmenting procedural content generation using NLP techniques, somewhat related to narrative generation
+
+* Domain specific language to simplify integration of certain NLP tasks into applications.
+
+* Document classification/recommendation methods that gives more control to its user.
+
+* Choose some NLP systems tightly coupled to a specific language and generalize it.

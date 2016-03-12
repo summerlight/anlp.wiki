@@ -1,0 +1,1 @@
+* [Tamil POS tagging](http://www.gelbukh.com/polibits/38_02.pdf)

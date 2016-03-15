@@ -16,6 +16,8 @@
 * Domain specific language to simplify integration of certain NLP tasks into applications.
 
 * Document classification/recommendation methods that gives more control to its user.
+  * For instance, we can split a single twitter timeline into multiple stream grouped by topic
+  * Or we can filter out uninteresting tweets from certain timeline
 
 * Choose some NLP systems tightly coupled to a specific language and generalize it.
 

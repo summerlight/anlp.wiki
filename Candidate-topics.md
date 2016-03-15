@@ -43,6 +43,12 @@
   * Well-defined problem with easy-to-find dataset (Wikipedia)
   * Still has a room to improve
 
+* Is is possible to apply NLP techniques to a programming language implementation?
+  * Some topics could be benefited from NLP techniques
+    * Parsing incomplete/incorrect code
+    * Use natural language information (comment, function/class name ...) for static analysis
+  * Though not sure about whether a PL can be considered as "a language other than English"
+
 * [Wikipedia page for NLP categories](https://en.wikipedia.org/wiki/Template:Natural_Language_Processing)
 
 * Similar projects, might be useful for evaluation of our project scope/size

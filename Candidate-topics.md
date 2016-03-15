@@ -26,3 +26,7 @@
 * Similar projects, might be useful for a judgement of our project size
   * [CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/reports.html)
   * [CS 229 Machine Learning Final Projects, Autumn 2013](http://cs229.stanford.edu/projects2013.html)
+
+* Transliteration system between languages
+  * [Stanford Phrasal: A Phrase-Based Translation System](http://nlp.stanford.edu/phrasal/)
+  * [Hangulize](http://hangulize.org/)

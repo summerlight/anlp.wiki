@@ -18,10 +18,13 @@
 * Document classification/recommendation methods that gives more control to its user.
   * For instance, we can split a single twitter timeline into multiple stream grouped by topic
   * Or we can filter out uninteresting tweets from certain timeline
+  * Other features like account, retweet/share, like, conversation context could be used
+    * Which means we have an opportunity to build a model upon this functionalities
 
 * Choose some NLP systems tightly coupled to a specific language and generalize it.
 
 * [Develop a scoring algorithm for student-written short-answer responses.](https://www.kaggle.com/c/asap-sas)
+  * The problem is that we don't have data set other than English
 
 * [SIGMORPHON 2016 Shared Task: Morphological Reinflection](http://ryancotterell.github.io/sigmorphon2016/)
 
@@ -32,3 +35,8 @@
 * Transliteration system between languages
   * [Stanford Phrasal: A Phrase-Based Translation System](http://nlp.stanford.edu/phrasal/)
   * [Hangulize](http://hangulize.org/)
+
+* [Language Identification](https://en.wikipedia.org/wiki/Language_identification)
+  * Identify which language is used for a given document
+  * Well-defined problem with easy-to-find dataset (Wikipedia)
+  * Still has a room to be improved

@@ -18,3 +18,5 @@
 * Document classification/recommendation methods that gives more control to its user.
 
 * Choose some NLP systems tightly coupled to a specific language and generalize it.
+
+* [Develop a scoring algorithm for student-written short-answer responses.](https://www.kaggle.com/c/asap-sas)

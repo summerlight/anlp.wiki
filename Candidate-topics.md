@@ -1,7 +1,5 @@
 * Lyric translation from english to other language with meaningful sentences
 
-* Domain specific language to simplify integration of certain NLP tasks into applications.
-
 * Document classification/recommendation methods that gives more control to its user.
   * For instance, we can split a single twitter timeline into multiple stream grouped by topic
   * Or we can filter out uninteresting tweets from certain timeline
@@ -36,6 +34,8 @@
   * Applying deep learning to NLP becomes a quite hot trend recently, though someone need to be familiar with machine learning techniques.
 
 * [Narrative generation](http://xenia.media.mit.edu/~mueller/storyund/storyres.html)
+
+* Domain specific language to simplify integration of certain NLP tasks into applications.
 
 * Choose some NLP systems tightly coupled to a specific language and generalize it.
 

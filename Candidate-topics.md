@@ -23,7 +23,7 @@
 
 * [SIGMORPHON 2016 Shared Task: Morphological Reinflection](http://ryancotterell.github.io/sigmorphon2016/)
 
-* Similar projects, might be useful for a judgement of our project size
+* Similar projects, might be useful for evaluation of our project scope/size
   * [CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/reports.html)
   * [CS 229 Machine Learning Final Projects, Autumn 2013](http://cs229.stanford.edu/projects2013.html)
 

@@ -11,7 +11,7 @@
   * Well-defined problem
   * Dataset and a baseline implementation are given
 
-* Transliteration system between languages
+* Transcription system between languages
   * [Stanford Phrasal: A Phrase-Based Translation System](http://nlp.stanford.edu/phrasal/)
   * [Hangulize](http://hangulize.org/)
 

@@ -4,4 +4,4 @@ On Ubuntu:
 1. `pip install numpy scipy`
 1. `pip install scikit-learn pystruct`
 
-Using Ubuntu(or other Debain-based Linux distribution) is recommended, as it would be very painful to compile those native libraries on Windows.
+Using Ubuntu(or other Debian-based Linux distribution) is recommended, as it would be very painful to compile those native libraries on Windows.

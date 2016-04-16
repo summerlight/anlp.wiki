@@ -13,7 +13,7 @@ In detail, this task is done over 3 steps:
   1. Multilingual text composition.
 
 ### Language identification
-This component tries to identify the exact spans of each language in the given document. Currently we use CRF as a learning model, and CRFsuite as a tool. In the large view, this task has 2 parts:
+This component tries to identify the exact spans of each language in the given document. Currently we use CRF as a learning model, and CRFsuite as a tool. In a broad view, this task has 2 parts:
   1. Feature engineering.
   1. Similar language classification. 
 Those parts should play their role cooperatively. For the detailed explanation, see the proposal.
